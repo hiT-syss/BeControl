@@ -12,7 +12,7 @@ VSVersionInfo(
     kids=[
         StringFileInfo([
             StringTable('040904B0', [
-                StringStruct('FileDescription', 'BeControl - Gesture game controller'),
+                StringStruct('FileDescription', 'BeControl - Video game controller'),
                 StringStruct('FileVersion', '1.0.0'),
                 StringStruct('InternalName', 'BeControl'),
                 StringStruct('OriginalFilename', 'BeControl.exe'),
